@@ -1,7 +1,7 @@
 from vllm import LLM, SamplingParams
 
 """
-We can use the vllm library to generate text using a pre-trained model.
+Serving LLMs locally with vLLM.
 """
 def main() -> None:
     llm = LLM("Qwen/Qwen2.5-1.5B-Instruct", gpu_memory_utilization=0.7)
